@@ -1,0 +1,23 @@
+{
+  "name": "yes",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/harsha5200-d/basic_node_app#readme",
+  "bugs": {
+    "url": "https://github.com/harsha5200-d/basic_node_app/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/harsha5200-d/basic_node_app.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
